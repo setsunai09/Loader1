@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <title>Вращающийся лоадер</title>
+    <link rel="stylesheet" href="setting.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Вращающийся лоадер</h1>
+        <div class="loader1">
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+            <div class="loader__stick"></div>
+        </div>
+        <p>Этапы создания + 4 готовые вариации</p>
+
+
+
+        <h2>Поэтапное создание</h2>
+        <p>Более конкретное обучение есть на сайте <a target="_blank"
+                href="https://htmlacademy.ru/demos/147#1">HTMLacademy</a></p>
+        <div class="steps">
+            <div class="step">1. Создаем разметку лоадера из лепестков в HTML
+                <div class="img1"><img src="img/fff.png" alt="fff"></div>
+            </div>
+            <div class="step">2. Для рисования лепестков используем псевдоэлемент ::after. Определяем размеры. Немного
+                скругляем углы. Добавляем position: absolute. А для элемента .loader добавляем position: relative.
+                <div class="img2"><img src="img/ррр.png" alt="ppp"></div>
+            </div>
+            <div class="step">3. Поворачивать лепестки будем за счёт трансформации rotate. С помощью CSS-свойства
+                transform-origin зададим для элемента .loader__stick точку вращения, чтобы оно происходило
+                вокруг центра лоадера. Сразу добавим нулевой угол поворота для первого лепестка.
+                <div class="img3"><img src="img/dsds.png" alt="dsds"></div>
+            </div>
+            <div class="step">4. Каждый последующий лепесток будет поворачиваться на 30 градусов (360 / 12 = 30). Так
+                для второго лепестка — transform: rotate(30deg). Для третьего — transform: rotate(60deg). Сразу
+                добавляем поворот для остальных лепестков.
+                <div class="img4"><img src="img/ddd.png" alt="ddd"></div>
+            </div>
+
+            <div class="step">5. Создадим анимацию spinner, которая будет менять прозрачность. Добавим анимацию spinner
+                для элемента с классом .loader__stick. Время установим равным 1.2s. Повторять анимацию будем бесконечно.
+
+                Так мы имитируем исчезновение лепестков.
+                <div class="img5"><img src="img/ууу.png" alt="eee"></div>
+            </div>
+
+            <div class="step">6. Сейчас лепестки исчезают и появляются одновременно. Заставим их делать это
+                последовательно. Для этого зададим каждому элементу задержку анимации с разницей в 0.1 секунды
+                (элементов 12, а вся анимация длится 1.2 секунды).
+
+                Сначала зададим animation-delay со значением 0s последнему лепестку, затем animation-delay со значением
+                -0.1s предпоследнему. Аналогично добавим animation-delay для остальных лепестков.
+                <div class="img6"><img src="img/hhh.png" alt="hhh"></div>
+                Готово!
+            </div>
+        </div>
+
+        <h2>Вариации лоадера</h2>
+        <div class="variations">
+            <div class="variant-card var-simp">
+                <div class="variant-title">Обычный</div>
+                <div class="loader">
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                </div>
+                <div>6x18px</div>
+            </div>
+
+            <div class="variant-card var-gold">
+                <div class="variant-title">Золотой</div>
+                <div class="loader">
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                </div>
+                <div>20x36px</div>
+                <div>border-radius: 30%;</div>
+            </div>
+
+            <div class="variant-card var-pink">
+                <div class="variant-title">Розовый</div>
+                <div class="loader">
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                </div>
+                <div>3x6px </div>
+                <div> border-radius: 10% 90%;</div>
+            </div>
+
+            <div class="variant-card var-blue">
+                <div class="variant-title">Голубой</div>
+                <div class="loader">
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                    <div class="loader__stick"></div>
+                </div>
+                <div>10x44px</div>
+                <div>border-radius: 60%;</div>
+            </div>
+        </div>
+
+
+    </div>
+</body>
+
+</html>
